@@ -1,0 +1,8 @@
+.dishes-list-container {
+  margin: 0px;
+  padding: 16px;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}

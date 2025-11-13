@@ -1,0 +1,76 @@
+.categories-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-bottom: 2px solid #e0e0e0;
+}
+.categories-list-container {
+  display: flex;
+  gap: 48px;
+  align-items: stretch;
+  overflow-x: auto;
+  margin: 0px;
+  list-style-type: none;
+  scrollbar-width: none;
+  padding: 0px 4px;
+  flex-grow: 1;
+  scroll-behavior: smooth;
+}
+.categories-list-container::-webkit-scrollbar {
+  display: none;
+}
+.categories-list-item {
+  padding: 16px 0;
+  white-space: nowrap;
+}
+.selected-category {
+  border-bottom: 2px solid red;
+}
+.categories-list-item-button {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0 4px;
+}
+.selected-category-button {
+  color: red;
+  font-weight: 600;
+}
+.scroll-button {
+  background-color: white;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  padding: 0 8px;
+  transition: opacity 0.3s;
+  z-index: 10;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+.scroll-button.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+.scroll-button.left {
+  position: sticky;
+  left: 0;
+}
+.scroll-button.right {
+  position: sticky;
+  right: 0;
+}
+.arrow-icon {
+  font-size: 16px;
+  color: #333;
+}
+@media screen and (min-width: 768px) {
+  .scroll-button {
+    padding: 0 12px;
+  }
+}

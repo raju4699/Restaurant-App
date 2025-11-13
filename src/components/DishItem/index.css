@@ -1,0 +1,141 @@
+.dish-list-item {
+  width: 100%;
+  border: 1px solid #bfbfbf;
+  border-radius: 6px;
+  padding: 6px;
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+.dish-item-first-container {
+  display: flex;
+  gap: 12px;
+  max-width: 60%;
+}
+.dish-type-container {
+  border: 1px solid #008000;
+  height: 24px;
+  width: 24px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+.dish-type-circle {
+  height: 12px;
+  width: 12px;
+  background-color: #008000;
+  border-radius: 50%;
+  margin: 0;
+}
+.non-veg {
+  border: 1px solid #c1442e;
+}
+.non-veg-circle {
+  background-color: #c1442e;
+}
+.dish-details-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dish-name {
+  color: black;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0px;
+}
+.dish-currency {
+  color: #333333;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0px;
+}
+.dish-description {
+  color: #bfbfbf;
+  font-family: Roboto;
+  font-size: 12px;
+  margin: 0px;
+}
+.not-available-text {
+  color: #c1442e;
+  font-family: Roboto;
+  font-size: 12px;
+  margin: 0px;
+}
+.counter-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  background-color: #008000;
+  border-radius: 24px;
+  width: 111px;
+}
+.counter-button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: transparent;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.counter-value {
+  color: #ffffff;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0px;
+}
+.customization-button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: transparent;
+  color: #007bff;
+  font-size: 14px;
+  font-family: Roboto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+}
+.dish-item-second-container {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.dish-calories {
+  color: #ffb300;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0px;
+  align-self: center;
+}
+.dish-image {
+  width: 80px;
+}
+
+@media screen and (min-width: 768px) {
+  .dish-type-container {
+    height: 32px;
+    width: 32px;
+  }
+  .dish-type-circle {
+    height: 16px;
+    width: 16px;
+  }
+  .dish-image {
+    align-self: stretch;
+    width: 120px;
+    max-height: 140px;
+  }
+}
